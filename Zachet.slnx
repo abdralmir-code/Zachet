@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="For_Zachet/For_Zachet.csproj" />
+  <Folder Name="/Элементы решения/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="For_Zachet/For_Zachet.csproj" Id="02939b72-e146-495a-b63c-58c5ead20889" />
 </Solution>
